@@ -22,17 +22,17 @@
 
 ```text
 💬 编程语言: 
-Java                     3 hrs 6 mins        ████████████████████████░   96.19 % 
-Cmake                    0 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
-C                        0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
+Java                     2 hrs 43 mins       ████████████████████████░   95.68 % 
+Cmake                    0 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
+C                        0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
 Json                     0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 编辑器: 
-Intellijidea             3 hrs 6 mins        ████████████████████████░   96.18 % 
-Vscode                   0 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
+Intellijidea             2 hrs 43 mins       ████████████████████████░   95.67 % 
+Vscode                   0 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.33 % 
 
 💻 操作系统: 
-Windows                  3 hrs 14 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 51 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -50,7 +50,7 @@ TypeScript               1 repo              ███████████�
 
 
 
- Last Updated on 10/12/2026 14:10:29 UTC
+ Last Updated on 11/12/2026 14:45:49 UTC
 <!--END_SECTION:waka-->
 
 <!--
