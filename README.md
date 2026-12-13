@@ -22,15 +22,15 @@
 
 ```text
 💬 编程语言: 
-Java                     3 hrs 7 mins        ███████████████████████░░   93.71 % 
-Python                   0 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
+Java                     2 hrs 43 mins       ██████████████████████░░░   86.80 % 
+Python                   0 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
 
 🔥 编辑器: 
-Intellijidea             3 hrs 7 mins        ███████████████████████░░   93.71 % 
-Vscode                   0 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
+Intellijidea             2 hrs 43 mins       ██████████████████████░░░   86.80 % 
+Vscode                   0 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
 
 💻 操作系统: 
-Windows                  3 hrs 19 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 8 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -48,7 +48,7 @@ TypeScript               1 repo              ███████████�
 
 
 
- Last Updated on 12/12/2026 14:33:51 UTC
+ Last Updated on 13/12/2026 13:01:42 UTC
 <!--END_SECTION:waka-->
 
 <!--
