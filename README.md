@@ -22,18 +22,13 @@
 
 ```text
 💬 编程语言: 
-Java                     0 hrs 45 mins       ██████████████████░░░░░░░   71.70 % 
-Unknown                  0 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
-Kotlin                   0 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
-Markdown                 0 hrs 1 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
-Json                     0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
+本周没有记录到任何活动
 
 🔥 编辑器: 
-Intellijidea             0 hrs 45 mins       ██████████████████░░░░░░░   71.61 % 
-Vscode                   0 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   28.39 % 
+本周没有记录到任何活动
 
 💻 操作系统: 
-Windows                  1 hrs 4 mins        █████████████████████████   100.00 % 
+本周没有记录到任何活动
 ```
 
 🤖 **AI Coding This Week** 
@@ -51,7 +46,7 @@ TypeScript               1 repo              ███████████�
 
 
 
- Last Updated on 30/12/2026 05:55:39 UTC
+ Last Updated on 31/12/2026 05:56:58 UTC
 <!--END_SECTION:waka-->
 
 <!--
